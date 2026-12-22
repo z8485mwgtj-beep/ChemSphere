@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087f5b">
+  <title>ChemSphere — Интерактивті химия әлемі</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">⚗ ChemSphere</a>
+  <button class="menu" id="menuBtn" aria-label="Мәзір">☰</button>
+  <nav id="nav">
+    <a href="#home">Басты бет</a><a href="#topics">Тақырыптар</a>
+    <a href="#lab">Виртуалды зертхана</a><a href="#models">3D модель</a>
+    <a href="#video">Видео</a><a href="#tasks">Тапсырмалар</a><a href="#reflection">Рефлексия</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="molecule">⚛</div>
+  <p class="eyebrow">ИНТЕРАКТИВТІ ХИМИЯ БІЛІМ БЕРУ ПЛАТФОРМАСЫ</p>
+  <h1>ChemSphere</h1>
+  <h2>Зертте. Бақыла. Талда. Қорытынды жаса!</h2>
+  <p>Интерактивті химия әлеміне қош келдіңіз!</p>
+  <a class="primary" href="#topics">Оқуды бастау →</a>
+</section>
+<section class="section">
+  <h2>Платформа бөлімдері</h2>
+  <div class="cards">
+    <a class="card" href="#topics"><span>📘</span><h3>Тақырыптар</h3><p>Электронды оқу материалы</p></a>
+    <a class="card" href="#lab"><span>🧪</span><h3>Виртуалды зертхана</h3><p>Құбылыстарды модельдеу</p></a>
+    <a class="card" href="#models"><span>🧬</span><h3>3D модель</h3><p>Молекулаларды кеңістікте қарастыру</p></a>
+    <a class="card" href="#video"><span>🎬</span><h3>Видео</h3><p>Бейнесабақтар</p></a>
+    <a class="card" href="#tasks"><span>✍️</span><h3>Тапсырмалар</h3><p>Білімді бекіту</p></a>
+    <a class="card" href="#reflection"><span>💡</span><h3>Рефлексия</h3><p>Өз оқуын бағалау</p></a>
+  </div>
+</section>
+<section id="topics" class="section tinted">
+  <p class="eyebrow">ОҚУ МАТЕРИАЛЫ</p><h2>Тақырыптар</h2>
+  <article class="panel">
+    <h3>Галогендер. Хлорсутек, тұз қышқылы және хлоридтер</h3>
+    <p><b>Оқу мақсаттары:</b></p>
+    <ul>
+      <li>10.2.1.41 – топ бойынша галогендердің физикалық және химиялық қасиеттерінің өзгеру заңдылығын түсіндіру;</li>
+      <li>10.2.1.42 – тұз қышқылының химиялық қасиеттерін оқып білу және оның қолданылу аймағын білу.</li>
+    </ul>
+    <button class="primary" data-book="0">Электронды кітапты ашу</button>
+    <div id="book" class="book hidden"></div>
+  </article>
+</section>
+<section id="lab" class="section">
+  <p class="eyebrow">ВИРТУАЛДЫ ОРТА</p><h2>Виртуалды зертхана</h2>
+  <div class="cards">
+    <article class="card"><span>🧪</span><h3>Галогендердің физикалық қасиеттерін зерттеу</h3><p>Түсі, агрегаттық күйі және топ бойынша өзгеру заңдылықтарын салыстыру.</p><button data-lab="0">Зерттеуді ашу</button></article>
+    <article class="card"><span>⚗️</span><h3>Тұз қышқылының химиялық қасиеттері</h3><p>Индикатор, карбонат, металл және негізбен әрекеттесу модельдері.</p><button data-lab="1">Зерттеуді ашу</button></article>
+    <article class="card"><span>🔬</span><h3>Галогендердің салыстырмалы қасиеттері</h3><p>Галогендердің белсенділігін және орынбасу реакцияларын салыстыру.</p><button data-lab="2">Зерттеуді ашу</button></article>
+  </div>
+  <div id="labResult" class="panel hidden"></div>
+</section>
+<section id="models" class="section tinted">
+  <h2>3D модельдер</h2><p>Молекулалардың құрылымын сызбалық түрде қарастырыңыз.</p>
+  <div class="modelbox"><div id="molecule" class="atom">H—Cl</div></div>
+  <div class="controls"><button data-model="H—Cl">HCl</button><button data-model="H—H">H₂</button><button data-model="O=C=O">CO₂</button><button data-model="Na⁺ · Cl⁻">NaCl</button></div>
+  <p class="muted">Бұл бөлімдегі кескіндер оқу мақсатындағы қарапайым сызбалық модельдер.</p>
+</section>
+<section id="video" class="section">
+  <h2>Видео сабақ</h2><article class="panel"><h3>Галогендер туралы</h3>
+  <label for="videoUrl">Google Drive бейнесінің сілтемесін енгізіңіз:</label>
+  <input id="videoUrl" type="url" placeholder="https://drive.google.com/...">
+  <button id="saveVideo" class="primary">Сілтемені сақтау</button>
+  <a id="openVideo" class="primary hidden" target="_blank" rel="noopener">Бейнені ашу ↗</a>
+  <p class="muted">Бейне сілтемесінің қолжетімділігі Google Drive-та «Сілтемесі бар кез келген адам көре алады» күйінде болуы керек.</p></article>
+</section>
+<section id="tasks" class="section tinted">
+  <h2>Тапсырмалар</h2><div class="tasknav">
+    <button data-task="0">1. Миға шабуыл</button><button data-task="1">2. Дұрыс өнімді таңдау</button>
+    <button data-task="2">3. Себебін түсіндір</button><button data-task="3">4. Галогендердің ығыстырылуы</button>
+    <button data-task="4">5. Ерітінділерді ажырату</button><button data-task="5">6. Теоретиктер</button>
+    <button data-task="6">7. Зерттеушілер</button><button data-task="7">8. Сиқырлы ұяшықтар</button>
+    <button data-task="8">9. Үй тапсырмасы: есептер</button>
+  </div><div id="taskArea" class="panel"><p>Тапсырманы таңдаңыз.</p></div>
+</section>
+<section id="reflection" class="section">
+  <h2>Рефлексия — БББ әдісі</h2><p>Сабақ соңында өз ойыңызды жазыңыз.</p>
+  <div class="cards three">
+    <label class="card">Білемін<textarea id="know" placeholder="Бүгінге дейін не білдім?"></textarea></label>
+    <label class="card">Білгім келеді<textarea id="want" placeholder="Тағы нені білгім келеді?"></textarea></label>
+    <label class="card">Білдім<textarea id="learned" placeholder="Бүгін не үйрендім?"></textarea></label>
+  </div><button id="saveReflection" class="primary">Жауаптарды сақтау</button><span id="savedMsg" class="muted"></span>
+</section>
+</main>
+<footer><b>ChemSphere</b><p>Орындағандар: Егемберді А., Жумадилла Д., Сейлбекова Д., Усмантаев А., Бейсен Ә.</p><p>Тобы: М1504-15</p></footer>
+<script src="app.js"></script>
+</body></html>
